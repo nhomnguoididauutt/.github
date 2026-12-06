@@ -1,15 +1,15 @@
 <div align="center">
-  <!-- Banner sóng xanh đêm phát sáng -->
+ 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a5f,100:38bdf8&height=220&section=header&text=Chi%20nè&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20VTUBER%20·%20MCP%20·%20UTT%20RESEARCH&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
 
-  <!-- Dòng chữ chạy hiệu ứng gõ phím -->
+ 
   <a href="https://www.tiktok.com/@vutuber.utt.ai">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Nhóm+những+người+đi+đầu+phát+triển+AI+VTuber+tại+UTT;Building+Autonomous+AI+VTuber+%26+MCP+Tools;Chị+khóa+trên+-+Bí+kíp+sinh+tồn+nơi+KTX" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Nhom+nhung+nguoi+di+dau+phat+trien+AI+VTuber+tai+UTT;Building+Autonomous+AI+VTuber+%26+MCP+Tools;Chi+khoa+tren+-+Bi+kip+sinh+ton+noi+KTX" alt="Typing SVG" />
+</a>
 
   <br/>
 
-  <!-- Huy hiệu đếm lượt xem & TikTok -->
+  
   <p>
     <img src="https://komarev.com/ghpvc/?username=nhomnguoididauutt&label=PROFILE%20VIEWS&color=0e75b6&style=flat-square" alt="Profile Views" />
     <a href="https://www.tiktok.com/@vutuber.utt.ai">
