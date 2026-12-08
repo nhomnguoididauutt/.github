@@ -1,7 +1,8 @@
 <img width="1920" height="1357" alt="bg-ktx-wireframe" src="https://github.com/user-attachments/assets/b1163267-d69a-4135-8d04-b7a34b6705b7" />
 <div align="center">
   
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a5f,100:38bdf8&height=220&section=header&text=Chi%20nè&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20VTUBER%20·%20MCP%20·%20UTT%20RESEARCH&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+ <div align="center">
+  <img src="https://raw.githubusercontent.com/nhomnguoididauutt/.github/main/profile/bg-ktx-wireframe.jpg" width="100%" alt="Chi nè Banner" />
 
   
   <a href="https://www.tiktok.com/@vutuber.utt.ai">
